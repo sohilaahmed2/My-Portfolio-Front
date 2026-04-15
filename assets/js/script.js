@@ -127,7 +127,7 @@ document.addEventListener("submit", async function (e) {
   btn.querySelector("span").textContent = "Sending...";
 
   try {
-    const response = await fetch("http://localhost:5123/api/contact/send", {
+    const response = await fetch("https://my-portfolio-back-g4se.onrender.com/api/contact/send", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
